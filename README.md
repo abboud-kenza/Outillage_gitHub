@@ -15,3 +15,9 @@ Il permet de pratiquer GitHub, les licences MIT, Markdown, les Issues et GitHub 
 ## Auteur
 
 Kenza Abboud
+
+## Site web
+
+Le site web est hébergé avec GitHub Pages.
+
+Lien :  https://abboud-kenza.github.io/Outillage_gitHub/
